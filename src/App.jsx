@@ -16,6 +16,8 @@ function App() {
     setCity(inputcity);  // Update the city to trigger the WeatherInfo hook
   };
 
+
+  
   useEffect(() => {
     if (weatherData && city) {
       setTemp(Math.round(weatherData.main.temp) + "°C");

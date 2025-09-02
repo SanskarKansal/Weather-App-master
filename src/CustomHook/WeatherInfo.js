@@ -1,8 +1,10 @@
 import { useState, useEffect, useCallback } from "react";
 
 function WeatherInfo(city) {
+
     const [data, setData] = useState(null);
     const apikey = '30174a46074d0d5fe20d8f36b9242dd3';
+
     useEffect(() => {
         const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${apikey}`;
         try {
@@ -22,7 +24,9 @@ function WeatherInfo(city) {
             }
         };
     }, [city]);
+
     return data;
+    
 }
 
 export default WeatherInfo;
